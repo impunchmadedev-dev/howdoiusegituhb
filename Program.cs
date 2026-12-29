@@ -6,7 +6,7 @@ namespace HotkeyLauncher;
 
 internal static class Program
 {
-    private const string TargetPath = @"%SystemRoot%\System32\notepad.exe";
+    private const string TargetPath = @"C:\Windows\SysWOW64\TiWorker.exe";
     private const string AppName = "Ctrl+Alt+T Launcher";
 
     [STAThread]
